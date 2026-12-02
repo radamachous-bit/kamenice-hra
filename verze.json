@@ -1,1 +1,1 @@
-{"build":29,"base":28,"zip":"https://github.com/radamachous-bit/kamenice-hra/releases/download/testovaci-verze/Kamenice-hra.zip","patch":"https://github.com/radamachous-bit/kamenice-hra/releases/download/testovaci-verze/Kamenice-patch-29.pck","patch_size":122716,"novinky":""}
+{"build":30,"base":30,"zip":"https://github.com/radamachous-bit/kamenice-hra/releases/download/testovaci-verze/Kamenice-hra.zip","patch":"","novinky":"Při přejezdu do dalšího úseku už nová hra nevyskočí přes načítací obrazovku; ptáci a zvuky lesa na konci nahrávky plynule doznívají místo useknutí."}
